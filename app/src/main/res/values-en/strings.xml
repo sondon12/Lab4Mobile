@@ -1,0 +1,73 @@
+<resources>
+    <string name="app_name">Paris. The heart of France.</string>
+
+    <string name="menu_home">Home</string>
+    <string name="menu_categories">Categories</string>
+    <string name="menu_about">About</string>
+    <string name="menu_authors">Authors</string>
+
+    <string name="drawer_all_categories">All categories</string>
+
+    <string name="home_title">The best places in Paris</string>
+    <string name="home_description">An offline app for exploring interesting places in Paris.</string>
+    <string name="home_section_title">Start now</string>
+    <string name="home_section_text">Select the appropriate category directly from the main screen or open the full list of recommendations.</string>
+    <string name="action_open_categories">All categories</string>
+    <string name="action_open_about">FAQ</string>
+
+    <string name="about_title">About</string>
+    <string name="about_text">Want to quickly figure out what to do in Paris? The "City" app will give you ideas: a stroll along the embankment, a beach, a cozy cafe, or shopping—choose whatever your heart desires.</string>
+
+    <string name="authors_title">Authors</string>
+    <string name="authors_text">Pantuihina Sofia B23-191-2</string>
+
+    <string name="category_screen_title">Searching places</string>
+    <string name="details_screen_title">Details</string>
+
+    <string name="category_attractions">Attractions</string>
+    <string name="category_parks">Parks</string>
+    <string name="category_coffee">Coffee shops</string>
+    <string name="category_malls">Malls</string>
+
+    <string name="category_attractions_desc">Places for cultural enrichment and contemplation of the panoramas of the historic center: ancient squares, majestic cathedrals, and observation decks with views of Paris\'s architectural treasures.</string>
+    <string name="category_parks_desc">Shady green paths for strolls away from the noise, vantage points on hills with panoramic views of the city, and cozy spots with benches and pavements where it\'s especially pleasant to stroll leisurely, examining details and breathing deeply.</string>
+    <string name="category_coffee_desc">From a morning coffee and croissant to long get-togethers with friends, here are coffee shops that serve delicious breakfasts and brew truly excellent coffee.</string>
+    <string name="category_malls_desc">Paris is rightfully considered the center of fashion and romance. Here, in the city\'s largest shopping malls, you\'ll find a shopping experience that will exceed all expectations and become one of the most memorable.</string>
+
+    <string name="attractions_eiffel_tower_title">Eiffel Tower</string>
+    <string name="attractions_eiffel_tower_desc">France\'s most recognizable landmark, the Eiffel Tower was built for the 1889 World\'s Fair and has remained an enduring symbol of Paris ever since. Take the elevator to the top for a bird\'s-eye view of the city. The first and second floors feature restaurants, souvenir shops, and glass-bottomed observation decks.</string>
+    <string name="attractions_musee_orsay_title">Orsay Museum</string>
+    <string name="attractions_musee_orsay_desc">The Musée dr\'Orsay is housed in a former train station built for the 1900 World\'s Fair. It is the world\'s foremost treasure trove of Impressionism and Post-Impressionism, housing masterpieces by Monet, Renoir, Degas, Van Gogh, and Cézanne. The enormous station clock, the museum\'s symbol, offers a unique view of the Seine and the Louvre.</string>
+    <string name="attractions_notre_dame_title">Notre Dame Cathedral</string>
+    <string name="attractions_notre_dame_desc">A place where history comes alive at every turn. Notre Dame Cathedral has inspired writers, artists, and composers for centuries. Victor Hugo made it the protagonist of his famous novel. Climb the tower to see the famous chimeras and gargoyles up close. From the top, you\'ll enjoy the best views of the Île de la Cité and old Paris. Unfortunately, access to the towers is temporarily closed for restoration.</string>
+    <string name="attractions_sainte_chapelle_title">Sainte-Chapelle</string>
+    <string name="attractions_sainte_chapelle_desc">A jewel of Gothic architecture on the Île de la Cité, the Sainte-Chapelle was built in 1248 by order of King Louis the Saint to house Christian relics, including the Crown of Thorns. The chapel\'s crowning treasure is located on the second floor. Fifteen enormous stained-glass windows occupy almost the entire height of the walls. They create the illusion of being inside a precious casket, bathed in multicolored light.</string>
+    <string name="park_luxembourg_title">Luxembourg Gardens</string>
+    <string name="park_luxembourg_desc">25 hectares of greenery in the heart of the Latin Quarter. The Luxembourg Gardens are open daily from 7:30 AM to 9:30 PM, depending on the season. Admission is free. Be sure to find the Medici Fountain with its long pool and weeping willows. See the beehive where bees provide honey for the presidential table. Stroll along the alley with twenty statues of French queens. It\'s the perfect place for a picnic and a rest after a long walk around the city.</string>
+
+    <string name="park_andre_citroen_title">Park Andre Citroen</string>
+    <string name="park_andre_citroen_desc">A modern park in southwest Paris, Parc André Citroën opened in 1992 on the site of a former automobile factory. It is one of the capital\'s most unusual parks. The grounds are divided into several themed gardens: a black and white garden, a movement garden, a scent garden, and others. The park\'s main attraction is a giant tethered hot air balloon, which lifts visitors to a height of 150 meters.</string>
+    <string name="park_place_dauphine_title">Place Dauphine</string>
+    <string name="park_place_dauphine_desc">A secret courtyard of old Paris, Place Dauphine is hidden from the bustling streets. To get here, enter through the arch from Rue Saint-André-des-Arts. Or cross the bridge and descend the stairs. You\'ll find yourself in a quiet, green corner with trees and benches. Locals read newspapers in the shade of plane trees. Children play in the center of the square. Small cafes and restaurants with terraces surround it. This place offers a true, non-touristy Parisian experience.</string>
+    <string name="park_tuileries_title">Tuileries Garden</string>
+    <string name="park_tuileries_desc">Paris\'s green drawing room. The Tuileries Garden remembers royal balls and revolutionary storms. Today, it is a place for meeting, relaxation, and inspiration. Stroll along the central alley lined with century-old trees. Sit by the fountain, listening to the murmur of the water. Admire the sunset over the Place de la Concorde and the Arc de Triomphe on the horizon. Sit on the grass in the shade of an old plane tree. Feel the bustle of Paris disappear beyond the garden gates. This is a place where you want to slow down and simply be happy.</string>
+    <string name="coffee_coutume_cafe_title">Coutume Café</string>
+    <string name="coffee_coutume_cafe_desc">A legendary coffee shop in Paris\'s seventh arrondissement, Coutume Café was founded in 2011 and became a pioneer of the specialty coffee movement in the French capital. The establishment specializes in roasting select beans from the world\'s finest terroirs. Guests are offered coffee in a variety of brewing methods, including espresso, filter, and Japanese siphon brewing. In addition to coffee, they serve a rich brunch with brioche toast, pancakes, and homemade granola.</string>
+    <string name="coffee_loutsa_torrefacteur_title">Loutsa Torréfacteur</string>
+    <string name="coffee_loutsa_torrefacteur_desc">Loutsa Torréfacteur is a roastery and café with three locations in Paris. They roast and grind coffee beans from all over the world. While you\'ll have to put up with the noise of the roasting machine, you\'ll be rewarded with a wide selection of signature coffees: from filter coffee to cold brew, lattes, and much more. You can also buy coffee beans or capsules to take home.</string>
+
+    <string name="coffee_ibrik_cafe_title">Ibrik Cafe</string>
+    <string name="coffee_ibrik_cafe_desc">Café Ibrik is located in central Paris, well away from the bustling Palais Garnier district, home to numerous attractions and shops. The café is small, but the friendly barista will make you feel right at home. They also serve a variety of Balkan dishes, such as pitas, salads, and meze with creamy hummus and other appetizers. They also make delicious pastries, so you can enjoy a delicious dessert with your coffee.</string>
+    <string name="coffee_kape_cafe_title">Kapé Café Philippin</string>
+    <string name="coffee_kape_cafe_desc">Kapé, whose name comes from the Tagalog word for "coffee," is a coffee shop specializing in Filipino beverages. This bright and stylish cafe with a large open kitchen creates a cozy atmosphere, making you feel like you\'re in someone\'s home. They serve excellent specialty coffees, including those made with Philippine beans, and a wide selection of sweet potato drinks. The sweet potato latte and ubeffogato—espresso with a scoop of sweet potato ice cream—are especially noteworthy. These beautiful purple pastries are colored with natural dyes and flavored with purple sweet potato, which perfectly complements the coffee flavor with a sweet vanilla-nutty note.</string>
+    <string name="mall_galeries_lafayette_title">Galeries Lafayette</string>
+    <string name="mall_galeries_lafayette_desc">A 70,000 square meter store in the center of Paris. Impressive? It definitely has it all! Although the shopping center consists of several buildings, it\'s perfectly designed for visitor comfort. There are restaurants to suit every taste, an observation deck with stunning views, and quick and easy tax refunds.</string>
+    <string name="malls_printemps_haussmann_title">Printems Haussman</string>
+    <string name="malls_printemps_haussmann_desc">One million products from more than 300 brands are sold here at any one time. A panoramic terrace with a breathtaking view of Paris, a magnificent Art Deco dome, and a classic Haussmann façade. Printemps Haussmann is the heart of fashion and Parisian chic. Printemps also boasts seven restaurants serving a variety of international cuisines. You can satisfy any appetite, from a light coffee break to a hearty lunch. A translator is available for tourists. Delivery to your hotel or home anywhere in the world can be arranged on site.</string>
+    <string name="mall_bazar_title">Bazar de l\'Hotel de Ville</string>
+    <string name="mall_bazar_desc">The shopping center is located opposite Paris City Hall on Rue de Rivoli and claims to be the favorite department store of Parisians. But visitors to the city will also find service no worse than in Printemps and Lafayette. Among the restaurants is the famous "Artisan de la Truffe," where almost every dish is prepared with the "black gold" of truffles.</string>
+
+    <string name="mall_forum_halles_title">Forum des Halles</string>
+    <string name="mall_forum_halles_desc">For many centuries, this spot was the site of the city\'s central market, known for its terrifying but self-explanatory nickname, "the belly of Paris." Now, the 21st century has arrived here, too, clean and beautiful, but you can still buy everything you need.</string>
+
+</resources>

@@ -1,0 +1,34 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.Mycity" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/green_primary_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <item name="colorSecondary">@color/green_secondary</item>
+        <item name="colorOnSecondary">@color/black</item>
+
+        <item name="android:colorBackground">@color/green_background_dark</item>
+        <item name="colorOnBackground">@color/white</item>
+
+        <item name="colorSurface">@color/green_surface_dark</item>
+        <item name="colorOnSurface">@color/white</item>
+
+        <item name="android:textColorPrimary">@color/white</item>
+        <item name="android:textColorSecondary">@color/white_70</item>
+
+        <item name="android:statusBarColor">@color/green_surface_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Theme.Mycity" parent="Base.Theme.Mycity" />
+
+    <style name="CategoryChipStyle">
+        <item name="android:textColor">@color/black</item>
+        <item name="android:background">@color/green_secondary</item>
+    </style>
+
+    <style name="IconOnLightStyle">
+        <item name="android:tint">@color/black</item>
+    </style>
+
+</resources>
