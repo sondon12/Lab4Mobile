@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/drawer_home"
+            android:icon="@drawable/ic_home"
+            android:title="@string/menu_home" />
+
+        <item
+            android:id="@+id/drawer_categories"
+            android:icon="@drawable/ic_category"
+            android:title="@string/drawer_all_categories" />
+
+        <item
+            android:id="@+id/drawer_attractions"
+            android:icon="@drawable/ic_attractions"
+            android:title="@string/category_attractions" />
+
+        <item
+            android:id="@+id/drawer_parks"
+            android:icon="@drawable/ic_park"
+            android:title="@string/category_parks" />
+
+        <item
+            android:id="@+id/drawer_coffee"
+            android:icon="@drawable/ic_coffee"
+            android:title="@string/category_coffee" />
+
+        <item
+            android:id="@+id/drawer_malls"
+            android:icon="@drawable/ic_malls"
+            android:title="@string/category_malls" />
+
+        <item
+            android:id="@+id/drawer_about"
+            android:icon="@drawable/ic_info"
+            android:title="@string/menu_about" />
+
+        <item
+            android:id="@+id/drawer_authors"
+            android:icon="@drawable/ic_authors"
+            android:title="@string/menu_authors" />
+    </group>
+</menu>
